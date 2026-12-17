@@ -157,4 +157,5 @@ Agents list these under "Needs the owner" and move on.
 - **Agents must not edit the same files.** Split areas by folder. Builders write new files. Shared files get the fewest lines. Two agents on one file means a hard merge.
 - **Keep the main session for merging and decisions only.** It does not fix bugs or read every file; it keeps STATE.md, answers agents and holds the bar.
 - **Shared machine**: agents run full builds only at the end and stop only the servers and browsers they started, by pid.
+- **Each agent owns its test setup.** Two agents running the same walk script against one shared stand-in database wiped each other's data and looked like a double-send bug. Keep each agent's scripts in its own folder, give it its own ports, and count results by its own keys, never the whole table.
 - **Tested against a stand-in is not tested against the provider.** Say so in REVIEW.md.

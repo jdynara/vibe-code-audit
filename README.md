@@ -7,7 +7,7 @@
   <img src="assets/badge-steps.svg" alt="9-step workflow" height="22">
   <img src="assets/badge-agents.svg" alt="Parallel agents" height="22">
   <img src="assets/badge-codex.svg" alt="Codex CLI optional" height="22">
-  <img src="assets/badge-private.svg" alt="Private" height="22">
+  <a href="LICENSE"><img src="assets/badge-license.svg" alt="License: proprietary" height="22"></a>
 </p>
 
 
@@ -139,6 +139,7 @@ It also triggers on "audit this app", "sweep it", "debug everything" and "make i
 | `templates/ROUND.md` | Brief for each fresh-eyes review round |
 | `templates/CONTINUE.md` | Hand-over brief when an agent stops mid-task |
 | `templates/REVIEW.md` | Honest guide for outside reviewers |
+| `scripts/gen-assets.mjs` | Rebuilds the README images |
 
 ## Tips from real runs
 
@@ -149,4 +150,4 @@ It also triggers on "audit this app", "sweep it", "debug everything" and "make i
 
 ---
 
-Private. Not for redistribution.
+© 2026 jdynara. All rights reserved. Viewing is allowed; using, copying or sharing it needs a paid license. See [LICENSE](LICENSE).
