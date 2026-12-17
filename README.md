@@ -1,23 +1,139 @@
 # vibe-code-audit
 
-A Claude Code skill for auditing an app built with AI before other people, or their AI code reviewers, look at it. Normal clicking already works; this process finds and fixes every edge case first.
+**Your AI-built app works when you click through it. This finds what breaks when someone else looks harder.**
 
-It runs: read-only inventory, a shared brief with safety rules, parallel find-and-fix agents (one per area, each in its own git worktree and branch, one commit per fix with a test), an outside second opinion with Codex CLI, a visual pass over every page and state, a merge, fresh-eyes review rounds until no P0-P2 remain, a deploy with a rollback, and an honest `REVIEW.md`.
+A Claude Code skill that audits and fixes an app before a partner, a client or their AI code reviewer goes through it. It doesn't stop at a report. Every finding gets fixed, tested and merged, then a fresh set of reviewers checks the result. It repeats until a full round comes back clean.
 
-## Contents
-- `SKILL.md`: the workflow, area list, edge-case checklist, owner-approval list and lessons learned.
-- `templates/BRIEF.md`: shared brief for find-and-fix agents.
-- `templates/CONTINUE.md`: brief for an agent taking over a stopped one.
-- `templates/ROUND.md`: brief for fresh-eyes review rounds.
-- `templates/REVIEW.md`: honest guide for outside reviewers.
+---
+
+## Why
+
+Apps built with AI pass the happy path. They fail at the edges:
+
+- Two people tap **Send** at once, and the customer gets two texts.
+- A list quietly stops at 1,000 rows, so totals are wrong with no warning.
+- Signing out leaves the last person's work in the browser on a shared computer.
+- An evening payment lands on tomorrow's date.
+- A pasted 10,000-character note breaks the layout or loses what was typed.
+- A sync says "success" when half of it failed.
+
+Normal clicking won't find any of these. An AI code reviewer will.
+
+## What one run looks like
+
+One real run on a production CRM (Next.js, Supabase, seven outside services):
+
+| | |
+|---|---|
+| Agents | 30+, running in parallel |
+| Fixes committed | 100+, each with a test |
+| Serious (data leak or data loss) | 4 found, 4 fixed |
+| Wrong numbers or broken flows | 15+ found and fixed |
+| Tests | 85 → 210+ |
+| Screens checked by eye | every page, phone and desktop, light and dark |
+
+## How it works
+
+```mermaid
+flowchart LR
+  A[1. Inventory<br/>read-only] --> B[2. Shared brief<br/>+ safety rules]
+  B --> C[3. Find-and-fix agents<br/>one per area, in parallel]
+  B --> D[4. Outside opinion<br/>Codex CLI]
+  C --> E[5. Visual pass<br/>every page, every state]
+  D --> F
+  E --> F[6. Merge<br/>tests green]
+  F --> G[7. Fresh-eyes rounds<br/>until no P0-P2]
+  G --> H[8. Deploy<br/>rollback ready]
+  H --> I[9. REVIEW.md]
+```
+
+| Step | What happens |
+|---|---|
+| **1. Inventory** | Reads the repo and the live app without changing anything: routes, providers, tables, settings, security headers, the current deploy (the rollback). |
+| **2. Brief** | One shared brief every agent follows: goal, base commit, safety rules, finding format, the quality bar. |
+| **3. Find and fix** | One agent per area (access, money, connectors, AI, inputs, saving, desktop, phone, repo...), each in its own git worktree and branch. One commit per fix, with a test. |
+| **4. Second opinion** | Codex reviews the riskiest code separately. Every claim gets checked before it counts. |
+| **5. Visual pass** | A headless browser walks every page at phone and desktop sizes, light and dark. It opens and closes every control three times, and an agent looks at every screenshot. |
+| **6. Merge** | One merge agent combines the branches with clear conflict rules. Types, lint, tests and build must pass. |
+| **7. Review rounds** | New agents that have never seen the code review the merged result and fix what they find. This repeats until a round finds nothing serious. |
+| **8. Deploy** | Rollback written down first. Live check on phone and desktop after. |
+| **9. REVIEW.md** | An honest guide for outside reviewers: how it works, how to run the checks, choices made on purpose, known limits. |
+
+## What it checks
+
+Each area gets the same edge-case list:
+
+- **Timing:** double taps, two tabs, two devices, slow requests finishing last
+- **Data:** rounding, time zones and daylight saving, lists past 1,000 rows, stale and deleted records
+- **Failures:** partial failures shown as success, retries that send twice, provider outages
+- **Security:** auth on every route, cross-site requests, rate limits, sign-out on shared devices, instructions hidden in outside text sent to AI
+- **Input:** 10,000 characters, emoji, right-to-left text, invisible characters, HTML, spreadsheet formulas
+- **Screens:** phone layout, dark mode, offline, every control opened and closed three times
+- **Honesty:** every button does what it says, and everything a person makes is saved
+
+## Levels
+
+| | Means | Rule |
+|---|---|---|
+| **P0** | Someone gets in, data leaks or is lost | Fix before anything ships |
+| **P1** | Wrong number, or a main flow breaks | Fix before anything ships |
+| **P2** | Visible bug | Fix before anything ships |
+| **P3** | Polish | Fix if quick, otherwise list in REVIEW.md |
+
+A run is done when a full fresh-eyes round finds **no P0, P1 or P2**.
+
+## Safety
+
+Agents work on copies, never on the live app.
+
+- No live database, live site or real provider is touched during the audit. Tests use local stand-ins with made-up data.
+- No emails, texts or messages are sent.
+- Secrets are never read or printed.
+- New database tables are written as files and applied only at deploy. Changes to existing tables, new keys, deploys of other apps and anything outward wait for the owner's OK.
+- Nothing is planted to make an AI reviewer go easy. REVIEW.md tells the truth, including known limits.
 
 ## Install
-Copy the folder into your Claude Code skills folder:
 
+```powershell
+Copy-Item -Recurse vibe-code-audit $HOME\.claude\skills\
 ```
+
+macOS / Linux:
+
+```bash
 cp -r vibe-code-audit ~/.claude/skills/
 ```
 
-On Windows (PowerShell): `Copy-Item -Recurse vibe-code-audit $HOME\.claude\skills\`
+Start a new Claude Code session in the app's repo and say:
 
-Start a new session. Trigger it with "audit this app", "sweep", "debug everything", "vibe code audit" or "make it bug-free before review".
+> vibe code audit
+
+It also triggers on "audit this app", "sweep it", "debug everything" and "make it bug-free before review".
+
+## Needs
+
+- Claude Code with background agents and git worktrees
+- A git repo with a test command (one gets added if missing)
+- Optional: [Codex CLI](https://github.com/openai/codex) for the second opinion
+- Optional: Playwright for the visual pass (the agents install it if needed)
+
+## Files
+
+| File | What it is |
+|---|---|
+| `SKILL.md` | The full workflow, area list, edge-case checklist, owner-approval list and lessons learned |
+| `templates/BRIEF.md` | Shared brief for the find-and-fix agents |
+| `templates/ROUND.md` | Brief for each fresh-eyes review round |
+| `templates/CONTINUE.md` | Hand-over brief when an agent stops mid-task |
+| `templates/REVIEW.md` | Honest guide for outside reviewers |
+
+## Tips from real runs
+
+- **Commit every 5 minutes.** Usage limits can stop agents mid-task, and `CONTINUE.md` lets another model pick up with nothing lost.
+- **One area per agent, split by folder.** Two agents on one file means a painful merge.
+- **The main session coordinates; it doesn't fix.** It keeps `STATE.md`, merges and makes decisions.
+- **Stand-in tests aren't provider tests.** REVIEW.md says which features still need a real sign-in.
+
+---
+
+Private. Not for redistribution.
