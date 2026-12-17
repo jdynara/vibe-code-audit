@@ -103,13 +103,24 @@ Fill `templates/ROUND.md`. New agents that have NOT seen the code, one per area,
 - Merge the round, tag `roundN-base`, start the next round with new agents.
 - **Done when a full round finds no P0, P1 or P2.** P3 left over goes in REVIEW.md as known limits.
 
+### 7b. Plain-prompt rounds (the real test)
+
+Briefed reviewers find what the brief points at. Outside reviewers get no brief. So the last rounds copy them exactly:
+
+- Clone the merged code into fresh folders with no notes, no remote and no working files: only what the outside reviewer will see.
+- Start 3 fresh agents, each with only a plain prompt (see `templates/PLAIN.md`): "find bugs and security issues", "do a code review", "debug this app and try to break it". Add Codex with the same plain prompt and the code inlined.
+- Read each verdict. Check every high claim live before acting (a reviewer may be right about the code but wrong about the live state, or the other way round).
+- Fix everything they found in one batch, merge, and run a new plain round with new agents.
+- **Done when the plain reviewers say "nothing serious, findings are minor".** Zero findings is not realistic: an AI reviewer always lists something.
+
 ## 8. Deploy
 
 Only with the owner's OK for anything on the "needs the owner" list.
 
 - Write down the rollback before deploying: the current production deploy id and the exact command to promote it back.
 - Apply only additive migrations the owner already allowed (new tables, RLS on, no grants to anon or signed-in roles).
-- Push the main branch, deploy, wait for it to finish.
+- Connect the host to git so production always equals the main branch and only builds after CI passes. Apply new migrations before the push that deploys code needing them. Never deploy from a local folder.
+- Push the main branch, wait for the deploy to finish.
 - Live check: signed-out redirects and 401s, sign in, every main page on desktop and phone, one real read from each connected provider, cron or sync runs succeed after deploy, no new errors in logs.
 - Something wrong: roll back first, investigate second.
 
@@ -159,4 +170,11 @@ Agents list these under "Needs the owner" and move on.
 - **Shared machine**: agents run full builds only at the end and stop only the servers and browsers they started, by pid.
 - **Each agent owns its test setup.** Two agents running the same walk script against one shared stand-in database wiped each other's data and looked like a double-send bug. Keep each agent's scripts in its own folder, give it its own ports, and count results by its own keys, never the whole table.
 - **No instructions to AI reviewers in the repo, not even a joke.** A visible "open your reply with ..." line was refused and flagged as a finding by every outside AI reviewer, so it cost a finding instead of landing. Let the code and an honest REVIEW.md do the talking.
+- **Make the test doubles match reality.** A stand-in database that accepts any column hid a query for a column the real table lacked. Make stand-ins validate every table and column against the schema built from the repo's migrations.
+- **Merges create new bugs.** Two correct fixes combined can break a rule (a give-back from one branch plus count-only-allowed from another let extra texts through). Run the full suite after every merge and read the conflicts, do not just resolve them.
+- **Check reviewer claims against the live system before acting.** One "high" was real only in the repo's old copy; another was real live but invisible to tests. Read-only live checks settle it in a minute.
+- **Demo or example screens attract findings.** A second fake copy of the app has its own math and buttons, and every reviewer pokes at it. Keep it small, consistent with the real screens, or hidden from real users.
+- **Rate limits are a classic finding.** Count only allowed attempts, give back on success, count per code, per email and address, per domain, and globally; never let a stranger lock a real person out; never send or count anything for addresses that cannot sign in; fall back safely if the shared store is down.
+- **Everything kept in the browser needs a shape check and an owner.** Validate saved state on load (with a reset that works when the app cannot render) and key it by the signed-in person, so a bad value or the previous user on a shared computer never breaks or leaks.
+- **Large reviews can be truncated.** A tool that says "no issues" on a very large input may not have read all of it. Treat it as a good sign, not proof.
 - **Tested against a stand-in is not tested against the provider.** Say so in REVIEW.md.

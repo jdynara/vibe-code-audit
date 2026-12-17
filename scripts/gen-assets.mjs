@@ -74,10 +74,10 @@ ${lanes}
 
 /* ---------- run (stat tiles) ---------- */
 const tiles = [
-  { v: '30+', l: ['agents, running', 'in parallel'] },
-  { v: '100+', l: ['fixes committed,', 'each with a test'] },
-  { v: '4/4', l: ['serious found and fixed', '(data leak or data loss)'] },
-  { v: '85 → 210+', l: ['tests', 'before and after'] },
+  { v: '60+', l: ['agents, running', 'in parallel'] },
+  { v: '300+', l: ['fixes committed,', 'each with a test'] },
+  { v: '0', l: ['critical or high left', 'after 11 rounds'] },
+  { v: '85 → 650+', l: ['tests', 'before and after'] },
   { v: 'Every', l: ['page checked by eye,', 'phone + desktop,', 'light + dark'] },
 ];
 function runSvg({ W, cols, tileH, vSize, lSize, pad, gap, headSize, file }) {
@@ -104,7 +104,7 @@ function runSvg({ W, cols, tileH, vSize, lSize, pad, gap, headSize, file }) {
 `;
     (w > tw ? [t.l.slice(1).join(' ')] : t.l.slice(1)).forEach((line, k) => { out += `<text x="${x + 20}" y="${y + 24 + vSize + lSize * (3.3 + k * 1.4)}" class="s" font-size="${lSize}" fill="${DIM}">${esc(line)}</text>`; });
   });
-  write(file, frame(W, Math.round(Hh), out, '', 'One real run: 30+ agents in parallel, 100+ fixes each with a test, 4 of 4 serious issues fixed, tests 85 to 210+, every page checked by eye'));
+  write(file, frame(W, Math.round(Hh), out, '', 'One real run: 60+ agents in parallel, 300+ fixes each with a test, no critical or high issues left after 11 rounds, tests 85 to 650+, every page checked by eye'));
 }
 runSvg({ W: 1280, cols: 5, tileH: 170, vSize: 40, lSize: 15.5, pad: 32, gap: 14, headSize: 14, file: 'run.svg' });
 runSvg({ W: 720, cols: 2, tileH: 178, vSize: 52, lSize: 21, pad: 36, gap: 18, headSize: 20, file: 'run-narrow.svg' });

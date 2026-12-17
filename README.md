@@ -34,7 +34,7 @@ One real run on a production CRM (Next.js, Supabase, seven outside services):
 
 <picture>
   <source media="(max-width: 640px)" srcset="assets/run-narrow.svg">
-  <img src="assets/run.svg" alt="One real run: 30+ agents in parallel, 100+ fixes each with a test, 4 of 4 serious issues fixed, tests 85 to 210+, every page checked by eye" width="100%">
+  <img src="assets/run.svg" alt="One real run: 60+ agents in parallel, 300+ fixes each with a test, no critical or high issues left after 11 rounds, tests 85 to 650+, every page checked by eye" width="100%">
 </picture>
 
 <details>
@@ -42,11 +42,13 @@ One real run on a production CRM (Next.js, Supabase, seven outside services):
 
 | | |
 |---|---|
-| Agents | 30+, running in parallel |
-| Fixes committed | 100+, each with a test |
-| Serious (data leak or data loss) | 4 found, 4 fixed |
+| Agents | 60+, running in parallel |
+| Fixes committed | 300+, each with a test |
+| Serious (data leak or data loss) | every one found was fixed |
+| Review rounds | 11, the last 3 by fresh AI reviewers given only a plain prompt |
+| Final outside verdict | "good shape, nothing serious, all findings minor" |
 | Wrong numbers or broken flows | 15+ found and fixed |
-| Tests | 85 → 210+ |
+| Tests | 85 → 650+ (unit, component and browser) |
 | Screens checked by eye | every page, phone and desktop, light and dark |
 
 </details>
@@ -66,7 +68,7 @@ One real run on a production CRM (Next.js, Supabase, seven outside services):
 | **4. Second opinion** | Codex reviews the riskiest code separately. Every claim gets checked before it counts. |
 | **5. Visual pass** | A headless browser walks every page at phone and desktop sizes, light and dark. It opens and closes every control three times, and an agent looks at every screenshot. |
 | **6. Merge** | One merge agent combines the branches with clear conflict rules. Types, lint, tests and build must pass. |
-| **7. Review rounds** | New agents that have never seen the code review the merged result and fix what they find. This repeats until a round finds nothing serious. |
+| **7. Review rounds** | New agents that have never seen the code review the merged result and fix what they find. The last rounds use fresh agents given only a plain prompt, exactly like an outside reviewer. This repeats until they say "nothing serious". |
 | **8. Deploy** | Rollback written down first. Live check on phone and desktop after. |
 | **9. REVIEW.md** | An honest guide for outside reviewers: how it works, how to run the checks, choices made on purpose, known limits. |
 
@@ -139,6 +141,7 @@ It also triggers on "audit this app", "sweep it", "debug everything" and "make i
 | `templates/ROUND.md` | Brief for each fresh-eyes review round |
 | `templates/CONTINUE.md` | Hand-over brief when an agent stops mid-task |
 | `templates/REVIEW.md` | Honest guide for outside reviewers |
+| `templates/PLAIN.md` | The plain prompts for the final outside-style rounds |
 | `scripts/gen-assets.mjs` | Rebuilds the README images |
 
 ## Tips from real runs
