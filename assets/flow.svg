@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="480" viewBox="0 0 1440 480" role="img" aria-label="How it works: 1 Inventory, 2 Brief, then in parallel 3 Find and fix with 5 Visual pass, and 4 Second opinion; both merge at 6 Merge, 7 Review rounds repeat until no P0-P2, 8 Deploy, 9 REVIEW.md">
+<title>How it works: 1 Inventory, 2 Brief, then in parallel 3 Find and fix with 5 Visual pass, and 4 Second opinion; both merge at 6 Merge, 7 Review rounds repeat until no P0-P2, 8 Deploy, 9 REVIEW.md</title>
+<style>
+.s{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif}
+.m{font-family:ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace}
+</style>
+<defs>
+<linearGradient id="acc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2DD4BF"/><stop offset="1" stop-color="#8B5CF6"/></linearGradient>
+<clipPath id="round"><rect width="1440" height="480" rx="20"/></clipPath>
+<marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1 L8 5 L1 9" fill="none" stroke="#9AA6B8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="ahA" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1 L8 5 L1 9" fill="none" stroke="#8B5CF6" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<linearGradient id="accD" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2DD4BF"/><stop offset="1" stop-color="#8B5CF6"/></linearGradient>
+</defs>
+<g clip-path="url(#round)">
+<rect width="1440" height="480" fill="#0A0E15"/>
+<text x="32" y="46" class="m" font-size="13" letter-spacing="2.5" fill="#2DD4BF">HOW IT WORKS</text>
+<text x="1408" y="46" text-anchor="end" class="m" font-size="13" fill="#5E6A7D">9 steps · parallel lanes merge at step 6</text><text x="381.7142857142857" y="70" class="m" font-size="11.5" letter-spacing="1.5" fill="#5E6A7D">LANE A · PARALLEL AGENTS</text><text x="381.7142857142857" y="454" class="m" font-size="11.5" letter-spacing="1.5" fill="#5E6A7D">LANE B · OUTSIDE OPINION</text><path d="M184 260 H203.85714285714286" fill="none" stroke="#4A5568" stroke-width="1.5"  marker-end="url(#ah)"/><path d="M358.8571428571429 260 C372.5714285714286 260 368 152 378.7142857142857 152" fill="none" stroke="#4A5568" stroke-width="1.5"  marker-end="url(#ah)"/><path d="M358.8571428571429 260 C372.5714285714286 260 368 368 378.7142857142857 368" fill="none" stroke="#4A5568" stroke-width="1.5"  marker-end="url(#ah)"/><path d="M545.7142857142858 152 H553.5714285714286" fill="none" stroke="#4A5568" stroke-width="1.5"  marker-end="url(#ah)"/><path d="M708.5714285714286 152 C722.2857142857142 152 717.7142857142858 242 728.4285714285714 242" fill="none" stroke="#4A5568" stroke-width="1.5"  marker-end="url(#ah)"/><path d="M533.7142857142858 368 H708.5714285714286 C722.2857142857142 368 717.7142857142858 278 728.4285714285714 278" fill="none" stroke="#4A5568" stroke-width="1.5"  marker-end="url(#ah)"/><path d="M883.4285714285714 260 H903.2857142857143" fill="none" stroke="#4A5568" stroke-width="1.5"  marker-end="url(#ah)"/><path d="M1058.2857142857142 260 H1078.142857142857" fill="none" stroke="#4A5568" stroke-width="1.5"  marker-end="url(#ah)"/><path d="M1233.142857142857 260 H1253" fill="none" stroke="#4A5568" stroke-width="1.5"  marker-end="url(#ah)"/><path d="M1024.2857142857142 200 C1024.2857142857142 130 940.2857142857143 130 940.2857142857143 196" fill="none" stroke="#8B5CF6" stroke-width="1.5" stroke-dasharray="4 4" marker-end="url(#ahA)"/>
+<rect x="920.2857142857143" y="134" width="124" height="24" rx="12" fill="#0A0E15" stroke="#8B5CF6" stroke-opacity="0.6"/>
+<text x="982.2857142857143" y="150.5" text-anchor="middle" class="m" font-size="12" fill="#C4B5FD">until no P0–P2</text><rect x="32" y="200" width="152" height="120" rx="12" fill="#111722" stroke="#1E2633" stroke-width="1"/>
+<text x="48" y="228" class="m" font-size="12" fill="#2DD4BF">01</text>
+<text x="48" y="253.575" class="s" font-size="16.5" font-weight="650" fill="#F2F5F9">Inventory</text><text x="48" y="275.275" class="s" font-size="14" fill="#9AA6B8">read-only</text><rect x="206.85714285714286" y="200" width="152" height="120" rx="12" fill="#111722" stroke="#1E2633" stroke-width="1"/>
+<text x="222.85714285714286" y="228" class="m" font-size="12" fill="#2DD4BF">02</text>
+<text x="222.85714285714286" y="253.575" class="s" font-size="16.5" font-weight="650" fill="#F2F5F9">Brief</text><text x="222.85714285714286" y="275.275" class="s" font-size="14" fill="#9AA6B8">+ safety rules</text><rect x="393.7142857142857" y="80" width="152" height="120" rx="12" fill="#111722" stroke="#1E2633" opacity="0.45"/>
+<rect x="387.7142857142857" y="86" width="152" height="120" rx="12" fill="#111722" stroke="#1E2633" opacity="0.75"/><rect x="381.7142857142857" y="92" width="152" height="120" rx="12" fill="#111722" stroke="#1E2633" stroke-width="1"/>
+<text x="397.7142857142857" y="120" class="m" font-size="12" fill="#2DD4BF">03</text>
+<text x="397.7142857142857" y="145.575" class="s" font-size="16.5" font-weight="650" fill="#F2F5F9">Find and fix</text><text x="397.7142857142857" y="167.27499999999998" class="s" font-size="14" fill="#9AA6B8">one agent per area,</text><text x="397.7142857142857" y="185.475" class="s" font-size="14" fill="#9AA6B8">in parallel</text><rect x="381.7142857142857" y="308" width="152" height="120" rx="12" fill="#111722" stroke="#1E2633" stroke-width="1"/>
+<text x="397.7142857142857" y="336" class="m" font-size="12" fill="#2DD4BF">04</text>
+<text x="397.7142857142857" y="361.575" class="s" font-size="16.5" font-weight="650" fill="#F2F5F9">Second opinion</text><text x="397.7142857142857" y="383.275" class="s" font-size="14" fill="#9AA6B8">Codex CLI</text><rect x="556.5714285714286" y="92" width="152" height="120" rx="12" fill="#111722" stroke="#1E2633" stroke-width="1"/>
+<text x="572.5714285714286" y="120" class="m" font-size="12" fill="#2DD4BF">05</text>
+<text x="572.5714285714286" y="145.575" class="s" font-size="16.5" font-weight="650" fill="#F2F5F9">Visual pass</text><text x="572.5714285714286" y="167.27499999999998" class="s" font-size="14" fill="#9AA6B8">every page,</text><text x="572.5714285714286" y="185.475" class="s" font-size="14" fill="#9AA6B8">every state</text><rect x="731.4285714285714" y="200" width="152" height="120" rx="12" fill="#111722" stroke="url(#accD)" stroke-width="1.5"/>
+<text x="747.4285714285714" y="228" class="m" font-size="12" fill="#2DD4BF">06</text>
+<text x="747.4285714285714" y="253.575" class="s" font-size="16.5" font-weight="650" fill="#F2F5F9">Merge</text><text x="747.4285714285714" y="275.275" class="s" font-size="14" fill="#9AA6B8">tests green</text><rect x="906.2857142857143" y="200" width="152" height="120" rx="12" fill="#111722" stroke="url(#accD)" stroke-width="1.5"/>
+<text x="922.2857142857143" y="228" class="m" font-size="12" fill="#2DD4BF">07</text>
+<text x="922.2857142857143" y="253.575" class="s" font-size="16.5" font-weight="650" fill="#F2F5F9">Review rounds</text><text x="922.2857142857143" y="275.275" class="s" font-size="14" fill="#9AA6B8">fresh eyes</text><rect x="1081.142857142857" y="200" width="152" height="120" rx="12" fill="#111722" stroke="#1E2633" stroke-width="1"/>
+<text x="1097.142857142857" y="228" class="m" font-size="12" fill="#2DD4BF">08</text>
+<text x="1097.142857142857" y="253.575" class="s" font-size="16.5" font-weight="650" fill="#F2F5F9">Deploy</text><text x="1097.142857142857" y="275.275" class="s" font-size="14" fill="#9AA6B8">rollback ready</text><rect x="1256" y="200" width="152" height="120" rx="12" fill="#111722" stroke="#1E2633" stroke-width="1"/>
+<text x="1272" y="228" class="m" font-size="12" fill="#2DD4BF">09</text>
+<text x="1272" y="253.575" class="s" font-size="16.5" font-weight="650" fill="#F2F5F9">REVIEW.md</text><text x="1272" y="275.275" class="s" font-size="14" fill="#9AA6B8">for outside</text><text x="1272" y="293.47499999999997" class="s" font-size="14" fill="#9AA6B8">reviewers</text>
+</g>
+<rect x="0.5" y="0.5" width="1439" height="479" rx="19.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.08"/>
+</svg>

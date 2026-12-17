@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="210" viewBox="0 0 960 210" role="img" aria-label="Levels: P0, P1, P2 fix before anything ships; P3 fix if quick, otherwise list in REVIEW.md">
+<title>Levels: P0, P1, P2 fix before anything ships; P3 fix if quick, otherwise list in REVIEW.md</title>
+<style>
+.s{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif}
+.m{font-family:ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace}
+</style>
+<defs>
+<linearGradient id="acc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2DD4BF"/><stop offset="1" stop-color="#8B5CF6"/></linearGradient>
+<clipPath id="round"><rect width="960" height="210" rx="20"/></clipPath>
+
+</defs>
+<g clip-path="url(#round)">
+<rect width="960" height="210" fill="#0A0E15"/>
+<text x="32" y="46" class="m" font-size="13" letter-spacing="2.5" fill="#2DD4BF">LEVELS</text>
+<text x="928" y="46" text-anchor="end" class="m" font-size="13" fill="#5E6A7D">done = a fresh-eyes round with no P0, P1 or P2</text><rect x="32" y="84" width="120" height="52" rx="26" fill="#F87171" fill-opacity="0.12" stroke="#F87171" stroke-opacity="0.55"/>
+<circle cx="60" cy="110" r="5" fill="#F87171"/>
+<text x="76" y="118" class="m" font-size="22" font-weight="700" fill="#F87171">P0</text><rect x="168" y="84" width="120" height="52" rx="26" fill="#FB923C" fill-opacity="0.12" stroke="#FB923C" stroke-opacity="0.55"/>
+<circle cx="196" cy="110" r="5" fill="#FB923C"/>
+<text x="212" y="118" class="m" font-size="22" font-weight="700" fill="#FB923C">P1</text><rect x="304" y="84" width="120" height="52" rx="26" fill="#FBBF24" fill-opacity="0.12" stroke="#FBBF24" stroke-opacity="0.55"/>
+<circle cx="332" cy="110" r="5" fill="#FBBF24"/>
+<text x="348" y="118" class="m" font-size="22" font-weight="700" fill="#FBBF24">P2</text><rect x="480" y="84" width="120" height="52" rx="26" fill="#94A3B8" fill-opacity="0.12" stroke="#94A3B8" stroke-opacity="0.55"/>
+<circle cx="508" cy="110" r="5" fill="#94A3B8"/>
+<text x="524" y="118" class="m" font-size="22" font-weight="700" fill="#94A3B8">P3</text><path d="M36 150 V158 H420 V150" fill="none" stroke="#5E6A7D" stroke-width="1.2"/>
+<text x="228" y="180" text-anchor="middle" class="s" font-size="16" fill="#9AA6B8">Fix before anything ships</text><path d="M484 150 V158 H596 V150" fill="none" stroke="#5E6A7D" stroke-width="1.2"/>
+<text x="480" y="180" class="s" font-size="16" fill="#9AA6B8">Fix if quick, otherwise list in REVIEW.md</text>
+</g>
+<rect x="0.5" y="0.5" width="959" height="209" rx="19.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.08"/>
+</svg>

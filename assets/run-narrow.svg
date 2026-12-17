@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="750" viewBox="0 0 720 750" role="img" aria-label="One real run: 30+ agents in parallel, 100+ fixes each with a test, 4 of 4 serious issues fixed, tests 85 to 210+, every page checked by eye">
+<title>One real run: 30+ agents in parallel, 100+ fixes each with a test, 4 of 4 serious issues fixed, tests 85 to 210+, every page checked by eye</title>
+<style>
+.s{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif}
+.m{font-family:ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace}
+</style>
+<defs>
+<linearGradient id="acc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2DD4BF"/><stop offset="1" stop-color="#8B5CF6"/></linearGradient>
+<clipPath id="round"><rect width="720" height="750" rx="20"/></clipPath>
+
+</defs>
+<g clip-path="url(#round)">
+<rect width="720" height="750" fill="#0A0E15"/>
+<text x="36" y="62" class="m" font-size="20" letter-spacing="2.5" fill="#2DD4BF">ONE REAL RUN</text>
+<text x="36" y="94" class="m" font-size="17" fill="#5E6A7D">production CRM · Next.js · Supabase · 7 outside services</text>
+<rect x="36" y="144" width="315" height="178" rx="12" fill="#111722" stroke="#1E2633"/>
+<rect x="56" y="144" width="28" height="2" fill="url(#acc)"/>
+<text x="56" y="220" class="s" font-size="52" font-weight="700" letter-spacing="-1" fill="#F2F5F9">30+</text>
+<text x="56" y="259.9" class="s" font-size="21" fill="#9AA6B8">agents, running</text>
+<text x="56" y="289.3" class="s" font-size="21" fill="#5E6A7D">in parallel</text>
+<rect x="369" y="144" width="315" height="178" rx="12" fill="#111722" stroke="#1E2633"/>
+<rect x="389" y="144" width="28" height="2" fill="url(#acc)"/>
+<text x="389" y="220" class="s" font-size="52" font-weight="700" letter-spacing="-1" fill="#F2F5F9">100+</text>
+<text x="389" y="259.9" class="s" font-size="21" fill="#9AA6B8">fixes committed,</text>
+<text x="389" y="289.3" class="s" font-size="21" fill="#5E6A7D">each with a test</text>
+<rect x="36" y="340" width="315" height="178" rx="12" fill="#111722" stroke="#1E2633"/>
+<rect x="56" y="340" width="28" height="2" fill="url(#acc)"/>
+<text x="56" y="416" class="s" font-size="52" font-weight="700" letter-spacing="-1" fill="#F2F5F9">4/4</text>
+<text x="56" y="455.9" class="s" font-size="21" fill="#9AA6B8">serious found and fixed</text>
+<text x="56" y="485.3" class="s" font-size="21" fill="#5E6A7D">(data leak or data loss)</text>
+<rect x="369" y="340" width="315" height="178" rx="12" fill="#111722" stroke="#1E2633"/>
+<rect x="389" y="340" width="28" height="2" fill="url(#acc)"/>
+<text x="389" y="416" class="s" font-size="52" font-weight="700" letter-spacing="-1" fill="#F2F5F9">85 → 210+</text>
+<text x="389" y="455.9" class="s" font-size="21" fill="#9AA6B8">tests</text>
+<text x="389" y="485.3" class="s" font-size="21" fill="#5E6A7D">before and after</text>
+<rect x="36" y="536" width="648" height="178" rx="12" fill="#111722" stroke="#1E2633"/>
+<rect x="56" y="536" width="28" height="2" fill="url(#acc)"/>
+<text x="56" y="612" class="s" font-size="52" font-weight="700" letter-spacing="-1" fill="#F2F5F9">Every</text>
+<text x="56" y="651.9" class="s" font-size="21" fill="#9AA6B8">page checked by eye,</text>
+<text x="56" y="681.3" class="s" font-size="21" fill="#5E6A7D">phone + desktop, light + dark</text>
+</g>
+<rect x="0.5" y="0.5" width="719" height="749" rx="19.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.08"/>
+</svg>

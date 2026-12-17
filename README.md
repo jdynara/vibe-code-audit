@@ -1,6 +1,15 @@
-# vibe-code-audit
+<p align="center">
+  <img src="assets/banner.svg" alt="vibe-code-audit: Your AI-built app works when you click through it. This finds what breaks when someone else looks harder." width="100%">
+</p>
 
-**Your AI-built app works when you click through it. This finds what breaks when someone else looks harder.**
+<p align="center">
+  <img src="assets/badge-skill.svg" alt="Claude Code skill" height="22">
+  <img src="assets/badge-steps.svg" alt="9-step workflow" height="22">
+  <img src="assets/badge-agents.svg" alt="Parallel agents" height="22">
+  <img src="assets/badge-codex.svg" alt="Codex CLI optional" height="22">
+  <img src="assets/badge-private.svg" alt="Private" height="22">
+</p>
+
 
 A Claude Code skill that audits and fixes an app before a partner, a client or their AI code reviewer goes through it. It doesn't stop at a report. Every finding gets fixed, tested and merged, then a fresh set of reviewers checks the result. It repeats until a full round comes back clean.
 
@@ -23,6 +32,14 @@ Normal clicking won't find any of these. An AI code reviewer will.
 
 One real run on a production CRM (Next.js, Supabase, seven outside services):
 
+<picture>
+  <source media="(max-width: 640px)" srcset="assets/run-narrow.svg">
+  <img src="assets/run.svg" alt="One real run: 30+ agents in parallel, 100+ fixes each with a test, 4 of 4 serious issues fixed, tests 85 to 210+, every page checked by eye" width="100%">
+</picture>
+
+<details>
+<summary>The numbers as a table</summary>
+
 | | |
 |---|---|
 | Agents | 30+, running in parallel |
@@ -32,20 +49,14 @@ One real run on a production CRM (Next.js, Supabase, seven outside services):
 | Tests | 85 → 210+ |
 | Screens checked by eye | every page, phone and desktop, light and dark |
 
+</details>
+
 ## How it works
 
-```mermaid
-flowchart LR
-  A[1. Inventory<br/>read-only] --> B[2. Shared brief<br/>+ safety rules]
-  B --> C[3. Find-and-fix agents<br/>one per area, in parallel]
-  B --> D[4. Outside opinion<br/>Codex CLI]
-  C --> E[5. Visual pass<br/>every page, every state]
-  D --> F
-  E --> F[6. Merge<br/>tests green]
-  F --> G[7. Fresh-eyes rounds<br/>until no P0-P2]
-  G --> H[8. Deploy<br/>rollback ready]
-  H --> I[9. REVIEW.md]
-```
+<picture>
+  <source media="(max-width: 640px)" srcset="assets/flow-narrow.svg">
+  <img src="assets/flow.svg" alt="How it works: 1 Inventory, 2 Brief, then in parallel 3 Find and fix with 5 Visual pass, and 4 Second opinion; both merge at 6 Merge, 7 Review rounds repeat until no P0-P2, 8 Deploy, 9 REVIEW.md" width="100%">
+</picture>
 
 | Step | What happens |
 |---|---|
@@ -72,6 +83,8 @@ Each area gets the same edge-case list:
 - **Honesty:** every button does what it says, and everything a person makes is saved
 
 ## Levels
+
+<img src="assets/levels.svg" alt="P0, P1 and P2: fix before anything ships. P3: fix if quick, otherwise list in REVIEW.md." width="100%">
 
 | | Means | Rule |
 |---|---|---|

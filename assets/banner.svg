@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="400" viewBox="0 0 1280 400" role="img" aria-label="vibe-code-audit: Your AI-built app works when you click through it. This finds what breaks when someone else looks harder.">
+<title>vibe-code-audit: Your AI-built app works when you click through it. This finds what breaks when someone else looks harder.</title>
+<style>
+.s{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif}
+.m{font-family:ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace}
+</style>
+<defs>
+<linearGradient id="acc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2DD4BF"/><stop offset="1" stop-color="#8B5CF6"/></linearGradient>
+<clipPath id="round"><rect width="1280" height="400" rx="20"/></clipPath>
+
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#FFFFFF" stroke-opacity="0.055" stroke-width="1"/></pattern>
+<radialGradient id="fade" cx="0.72" cy="0.5" r="0.6"><stop offset="0" stop-color="#fff" stop-opacity="1"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+<mask id="gridMask"><rect width="1280" height="400" fill="url(#fade)"/></mask>
+<radialGradient id="glowT" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#2DD4BF" stop-opacity="0.22"/><stop offset="1" stop-color="#2DD4BF" stop-opacity="0"/></radialGradient>
+<radialGradient id="glowV" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#8B5CF6" stop-opacity="0.20"/><stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/></radialGradient>
+<linearGradient id="laneG" gradientUnits="userSpaceOnUse" x1="800" y1="0" x2="1092" y2="0"><stop offset="0" stop-color="#2DD4BF" stop-opacity="0"/><stop offset="0.25" stop-color="#2DD4BF" stop-opacity="0.9"/><stop offset="1" stop-color="#8B5CF6"/></linearGradient>
+<linearGradient id="ringG" gradientUnits="userSpaceOnUse" x1="1092" y1="158" x2="1176" y2="242"><stop offset="0" stop-color="#2DD4BF"/><stop offset="1" stop-color="#8B5CF6"/></linearGradient>
+<linearGradient id="topLine" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2DD4BF" stop-opacity="0"/><stop offset="0.5" stop-color="#2DD4BF" stop-opacity="0.7"/><stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/></linearGradient>
+</defs>
+<g clip-path="url(#round)">
+<rect width="1280" height="400" fill="#0A0E15"/>
+
+<rect width="1280" height="400" fill="url(#grid)" mask="url(#gridMask)"/>
+<ellipse cx="1040" cy="210" rx="300" ry="220" fill="url(#glowT)"/>
+<ellipse cx="1160" cy="150" rx="220" ry="180" fill="url(#glowV)"/>
+<rect x="0" y="0" width="1280" height="1.5" fill="url(#topLine)"/>
+<text x="80" y="116" class="m" font-size="14" letter-spacing="3" fill="#2DD4BF">CLAUDE CODE SKILL</text>
+<text x="78" y="196" class="s" font-size="76" font-weight="700" letter-spacing="-2.5" fill="#F2F5F9">vibe-code-<tspan fill="url(#acc)">audit</tspan></text>
+<text x="80" y="252" class="s" font-size="24" fill="#9AA6B8">Your AI-built app works when you click through it.</text>
+<text x="80" y="286" class="s" font-size="24" fill="#9AA6B8">This finds what breaks when someone else looks harder.</text>
+<text x="80" y="340" class="m" font-size="13" letter-spacing="1" fill="#5E6A7D">find  ·  fix  ·  test  ·  merge  ·  fresh-eyes review</text>
+<path d="M800 124 H950 C1010 124 1030 200 1092 200" fill="none" stroke="url(#laneG)" stroke-width="2" stroke-linecap="round"/>
+<circle cx="900" cy="124" r="4" fill="#0A0E15" stroke="#2DD4BF" stroke-width="2"/>
+<path d="M800 162 H950 C1010 162 1030 200 1092 200" fill="none" stroke="url(#laneG)" stroke-width="2" stroke-linecap="round"/>
+<circle cx="937" cy="162" r="4" fill="#0A0E15" stroke="#2DD4BF" stroke-width="2"/>
+<path d="M800 200 H950 C1010 200 1030 200 1092 200" fill="none" stroke="url(#laneG)" stroke-width="2" stroke-linecap="round"/>
+<circle cx="904" cy="200" r="4" fill="#0A0E15" stroke="#2DD4BF" stroke-width="2"/>
+<path d="M800 238 H950 C1010 238 1030 200 1092 200" fill="none" stroke="url(#laneG)" stroke-width="2" stroke-linecap="round"/>
+<circle cx="941" cy="238" r="4" fill="#0A0E15" stroke="#2DD4BF" stroke-width="2"/>
+<path d="M800 276 H950 C1010 276 1030 200 1092 200" fill="none" stroke="url(#laneG)" stroke-width="2" stroke-linecap="round"/>
+<circle cx="908" cy="276" r="4" fill="#0A0E15" stroke="#2DD4BF" stroke-width="2"/>
+<circle cx="1134" cy="200" r="58" fill="none" stroke="url(#ringG)" stroke-opacity="0.18" stroke-width="1"/>
+<circle cx="1134" cy="200" r="42" fill="#0E1420" stroke="url(#ringG)" stroke-width="2.5"/>
+<path d="M1117 201 L1129 213 L1152 188" fill="none" stroke="url(#ringG)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<rect x="0.5" y="0.5" width="1279" height="399" rx="19.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.08"/>
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1344" viewBox="0 0 720 1344" role="img" aria-label="How it works, 9 steps">
+<title>How it works, 9 steps</title>
+<style>
+.s{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif}
+.m{font-family:ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace}
+</style>
+<defs>
+<linearGradient id="acc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2DD4BF"/><stop offset="1" stop-color="#8B5CF6"/></linearGradient>
+<clipPath id="round"><rect width="720" height="1344" rx="20"/></clipPath>
+<marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1 L8 5 L1 9" fill="none" stroke="#9AA6B8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="ahA" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1 L8 5 L1 9" fill="none" stroke="#8B5CF6" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<linearGradient id="accD" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2DD4BF"/><stop offset="1" stop-color="#8B5CF6"/></linearGradient>
+</defs>
+<g clip-path="url(#round)">
+<rect width="720" height="1344" fill="#0A0E15"/>
+<rect x="36" y="36" width="648" height="132" rx="12" fill="#111722" stroke="#1E2633" stroke-width="1"/>
+<text x="58" y="75" class="m" font-size="17" fill="#2DD4BF">01</text>
+<text x="58" y="113.75" class="s" font-size="25" font-weight="650" fill="#F2F5F9">Inventory</text><text x="58" y="143.2" class="s" font-size="19" fill="#9AA6B8">read-only</text><path d="M360 168 V209" fill="none" stroke="#4A5568" stroke-width="1.5"  marker-end="url(#ah)"/><rect x="36" y="212" width="648" height="132" rx="12" fill="#111722" stroke="#1E2633" stroke-width="1"/>
+<text x="58" y="251" class="m" font-size="17" fill="#2DD4BF">02</text>
+<text x="58" y="289.75" class="s" font-size="25" font-weight="650" fill="#F2F5F9">Brief</text><text x="58" y="319.2" class="s" font-size="19" fill="#9AA6B8">+ safety rules</text><path d="M360 344 C360 368 185 368 185 383" fill="none" stroke="#4A5568" stroke-width="1.5"  marker-end="url(#ah)"/><path d="M360 344 C360 368 529 368 529 395" fill="none" stroke="#4A5568" stroke-width="1.5"  marker-end="url(#ah)"/><rect x="48" y="386" width="298" height="158" rx="12" fill="#111722" stroke="#1E2633" opacity="0.45"/>
+<rect x="42" y="392" width="298" height="158" rx="12" fill="#111722" stroke="#1E2633" opacity="0.75"/><rect x="36" y="398" width="298" height="158" rx="12" fill="#111722" stroke="#1E2633" stroke-width="1"/>
+<text x="58" y="437" class="m" font-size="17" fill="#2DD4BF">03</text>
+<text x="58" y="475.75" class="s" font-size="25" font-weight="650" fill="#F2F5F9">Find and fix</text><text x="58" y="505.2" class="s" font-size="19" fill="#9AA6B8">one agent per area,</text><text x="58" y="529.9" class="s" font-size="19" fill="#9AA6B8">in parallel</text><rect x="374" y="398" width="310" height="158" rx="12" fill="#111722" stroke="#1E2633" stroke-width="1"/>
+<text x="396" y="437" class="m" font-size="17" fill="#2DD4BF">04</text>
+<text x="396" y="475.75" class="s" font-size="25" font-weight="650" fill="#F2F5F9">Second opinion</text><text x="396" y="505.2" class="s" font-size="19" fill="#9AA6B8">Codex CLI</text><path d="M185 556 V597" fill="none" stroke="#4A5568" stroke-width="1.5"  marker-end="url(#ah)"/><rect x="36" y="600" width="298" height="158" rx="12" fill="#111722" stroke="#1E2633" stroke-width="1"/>
+<text x="58" y="639" class="m" font-size="17" fill="#2DD4BF">05</text>
+<text x="58" y="677.75" class="s" font-size="25" font-weight="650" fill="#F2F5F9">Visual pass</text><text x="58" y="707.2" class="s" font-size="19" fill="#9AA6B8">every page,</text><text x="58" y="731.9" class="s" font-size="19" fill="#9AA6B8">every state</text><path d="M185 758 C185 782 320 776 320 799" fill="none" stroke="#4A5568" stroke-width="1.5"  marker-end="url(#ah)"/><path d="M529 556 V758 C529 782 400 776 400 799" fill="none" stroke="#4A5568" stroke-width="1.5"  marker-end="url(#ah)"/><rect x="36" y="802" width="648" height="132" rx="12" fill="#111722" stroke="url(#accD)" stroke-width="1.5"/>
+<text x="58" y="841" class="m" font-size="17" fill="#2DD4BF">06</text>
+<text x="58" y="879.75" class="s" font-size="25" font-weight="650" fill="#F2F5F9">Merge</text><text x="58" y="909.2" class="s" font-size="19" fill="#9AA6B8">tests green</text><path d="M360 934 V975" fill="none" stroke="#4A5568" stroke-width="1.5"  marker-end="url(#ah)"/><rect x="36" y="978" width="438" height="132" rx="12" fill="#111722" stroke="url(#accD)" stroke-width="1.5"/>
+<text x="58" y="1017" class="m" font-size="17" fill="#2DD4BF">07</text>
+<text x="58" y="1055.75" class="s" font-size="25" font-weight="650" fill="#F2F5F9">Review rounds</text><text x="58" y="1085.2" class="s" font-size="19" fill="#9AA6B8">fresh eyes</text><path d="M474 1012 C544 1012 544 1076 477 1076" fill="none" stroke="#8B5CF6" stroke-width="2" stroke-dasharray="5 5" marker-end="url(#ahA)"/>
+<text x="552" y="1038" class="m" font-size="18" fill="#C4B5FD">until no</text>
+<text x="552" y="1064" class="m" font-size="18" fill="#C4B5FD">P0–P2</text><path d="M255 1110 V1151" fill="none" stroke="#4A5568" stroke-width="1.5"  marker-end="url(#ah)"/><rect x="36" y="1154" width="310" height="132" rx="12" fill="#111722" stroke="#1E2633" stroke-width="1"/>
+<text x="58" y="1193" class="m" font-size="17" fill="#2DD4BF">08</text>
+<text x="58" y="1231.75" class="s" font-size="25" font-weight="650" fill="#F2F5F9">Deploy</text><text x="58" y="1261.2" class="s" font-size="19" fill="#9AA6B8">rollback ready</text><path d="M346 1220 H371" fill="none" stroke="#4A5568" stroke-width="1.5"  marker-end="url(#ah)"/><rect x="374" y="1154" width="310" height="154" rx="12" fill="#111722" stroke="#1E2633" stroke-width="1"/>
+<text x="396" y="1193" class="m" font-size="17" fill="#2DD4BF">09</text>
+<text x="396" y="1231.75" class="s" font-size="25" font-weight="650" fill="#F2F5F9">REVIEW.md</text><text x="396" y="1261.2" class="s" font-size="19" fill="#9AA6B8">for outside</text><text x="396" y="1285.9" class="s" font-size="19" fill="#9AA6B8">reviewers</text>
+</g>
+<rect x="0.5" y="0.5" width="719" height="1343" rx="19.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.08"/>
+</svg>
