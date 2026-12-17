@@ -1,5 +1,6 @@
 import fs from 'node:fs';
-const OUT = new URL('../assets', import.meta.url).pathname.replace(/^/([A-Za-z]:)/, '$1');
+import { fileURLToPath } from 'node:url';
+const OUT = fileURLToPath(new URL('../assets/', import.meta.url));
 fs.mkdirSync(OUT, { recursive: true });
 
 const SANS = `-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif`;
@@ -263,6 +264,6 @@ for (const [f, l, r] of [
   ['badge-steps.svg', 'workflow', '9 steps'],
   ['badge-agents.svg', 'agents', 'parallel'],
   ['badge-codex.svg', 'Codex CLI', 'optional'],
-  ['badge-private.svg', 'license', 'private'],
+  ['badge-license.svg', 'license', 'proprietary'],
 ]) badge(f, l, r, bw(l), bw(r));
 console.log('ok');
